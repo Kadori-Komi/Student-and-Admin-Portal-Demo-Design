@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Allocation Slip</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+    .slip {
+      width: 320px;
+      background: #fff;
+      padding: 20px;
+      border: 1px dashed #333;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    .slip h2 {
+      text-align: center;
+      margin: 0 0 15px;
+    }
+    .line {
+      font-size: 14px;
+      margin: 6px 0;
+      display: flex;
+      justify-content: space-between;
+    }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 20px;
+      color: #666;
+    }
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .slip {
+        box-shadow: none;
+        border: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="slip">
+    <h2>Hostel Allocation Slip</h2>
+    <div class="line"><strong>Name:</strong> <span>Okon Ubong Blessing</span></div>
+    <div class="line"><strong>Student ID:</strong> <span>01237016</span></div>
+    <div class="line"><strong>Department:</strong> <span>Public Administration</span></div>
+    <div class="line"><strong>Room:</strong> <span>8</span></div>
+    <div class="line"><strong>Hostel:</strong> <span>Hostel 2</span></div>
+    <div class="line"><strong>Allocation Date:</strong> <span>2025-08-06</span></div>
+    <div class="line"><strong>Status:</strong> <span>Allocated</span></div>
+    <div class="footer">Keep this slip for record purposes.</div>
+  </div>
+</body>
+</html>

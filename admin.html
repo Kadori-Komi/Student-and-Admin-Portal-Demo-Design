@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+</head>
+<body>
+    <div class="login-page">
+        <header><b>Hostel allocation portal</b></header>
+        <header class="header">Admin Portal</header><br>
+        <div class="form"> 
+            <form class="admin-form">
+                <h3>Admin Portal</h3>    
+                <input type="text" id="username" placeholder="admin@admin.com"/>
+                <input type="password" id="password" placeholder="Password"/>
+                <button type="submit">Login</button>
+                <p class="message">Login as? <a href="/index.html">Student</a></p>    
+            </form>
+        </div>
+    </div>
+
+    <script>
+    // Toggle animation for links (unchanged)
+    $('.message a').click(function()  {
+        $('form').animate({height: "toggle", opacity:"toggle"}, "slow");
+    });
+
+    // Handle login check
+    $('.admin-form').submit(function(event) {
+        event.preventDefault(); // stop normal form submit
+        const username = $('#username').val().trim();
+        const password = $('#password').val().trim();
+
+        if(username === "admin@admin.com" && password === "admin@123") {
+            window.location.href = "admindashboard.html"; // redirect on success
+        } else {
+            alert("Invalid username or password");
+        }
+    });
+    </script>
+</body>
+</html>

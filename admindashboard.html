@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src='https://code.jquery.com/jquery-3.4.1.min.js'>
+    </script>
+    <style>
+        .info-row {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  color: #ffff;
+  display: flex;
+  justify-content: space-between;
+}
+
+.info-row .label {
+  font-weight: bold;
+  color: #ffff;
+}
+
+.unpaid {
+  color: #b00020;
+  font-weight: bold;
+}
+    </style>
+</head>
+<body>
+    <div class="login-page">
+        <header><b>Hostel allocation portal </b></header>
+        <header class="header">Admin Dashboard</header><br>
+        <div class="form">
+        <form class="login-form">
+<div class="info-row"><span class="label">Name:</span> Okon Ubong Blessing</div>
+  <div class="info-row"><span class="label">ID:</span> 01237016</div>
+  <div class="info-row"><span class="label">Department:</span> Public Administration</div>
+  <div class="info-row"><span class="label">Level:</span> 300</div>
+  <div class="info-row"><span class="label">Gender:</span> Female</div>
+  <div class="info-row"><span class="label">Hostel Preference:</span> B</div>
+  <div class="info-row"><span class="label">Room Type:</span> Shared Application</div>
+  <div class="info-row"><span class="label">Date:</span> 2025-08-06</div>
+  <div class="info-row unpaid"><span class="label">Payment:</span> Unpaid</div>
+    
+        <input type="text" placeholder="Assign Hostel Name"/>
+        <input type="text" placeholder="Room Number"/>
+        
+        <input type="text" placeholder="mm/dd/yyyy"/>
+
+        <select id="department" name="department">
+            <option value="" disabled selected>Allocation Status</option>
+            <option value="Paid">Paid</option>
+            <option value="Unpaid">Unpaid</option>  
+         </select>
+
+      <button>Update Allocation</button><br><br><button style="background: #b00020;"><a href="/slip.html" style="text-decoration: none; color:#ffff;"> Print </a></button>
+    </div>
+
+</body>
+</html>

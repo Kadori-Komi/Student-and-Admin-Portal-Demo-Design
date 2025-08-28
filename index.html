@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login/Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src='https://code.jquery.com/jquery-3.4.1.min.js'>
+    </script>
+</head>
+<body>
+    <div class="login-page">
+        <header><b>Hostel allocation portal </b></header>
+        <header class="header">Student Portal</header><br>
+        <div class="form">
+        <form class="register-form">
+        <h3> Student Apllicant </h3>      
+        <input type="text" placeholder="Student ID"/>
+        <input type="text" placeholder="Full Name"/>
+        <select id="department" name="department">
+         <option value=" selected disabled">Select Your Department</option>   
+         <option value="computer science">Computer Science</option>
+         <option value="Elect Engeerine">Electrical Engineering</option>
+         <option value="Public Administration">Public Administration</option>
+         <option value="Engeerine">Engineering</option>
+         <option value="Business Administration">Business Administration</option>
+         <option value="SLT">SLT</option>
+         <option value="COM">COM</option>
+         <option value="Statictics">Statictics</option>   
+         </select>
+
+            
+        <input type="text" placeholder="Hostel Preference"/>
+        <input type="text" placeholder="Room Type"/>
+        
+        <select id="department" name="department">
+            <option value="" disabled selected>Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+         </select>
+
+        <select id="department" name="department">
+            <option value="" disabled selected>Academic Level</option>
+            <option value="100">100</option>
+            <option value="200">200</option>
+            <option value="300">300</option>
+            <option value="400">400</option>
+         </select>
+
+        <input type="text" placeholder="mm/dd/yyyy"/>
+
+        <select id="department" name="department">
+            <option value="" disabled selected>Payment Status</option>
+            <option value="Paid">Paid</option>
+            <option value="Unpaid">Unpaid</option>  
+         </select>
+
+        <button>Submit</button>
+        <p class="message">Already Registered?<a href="#"> Student Comfirmation</a></p>
+        </form>
+        
+        <form class="login-form" onsubmit="
+    event.preventDefault(); 
+    var id = this.querySelector('input').value.trim();
+    if(id === '01237016') {
+        window.location.href='slip.html';
+    } else {
+        alert('Invalid Student ID');
+    }
+">
+    <h3>Student Confirmation</h3>     
+    <input type="text" placeholder="Enter Student ID"/>
+    <button type="submit">Enter</button>
+    <p class="message">Not Registered?<a href="#"> Student Applicant </a></p>
+    <p class="message">Login as?<a href='/admin.html'> Admin</a></p>    
+</form>
+
+        </div>
+    </div>
+
+    <script>
+    $('.message a').click(function()  {
+    $('form').animate({height: "toggle", opacity:"toggle"}, "slow");
+    });
+    </script>
+</body>
+</html>
